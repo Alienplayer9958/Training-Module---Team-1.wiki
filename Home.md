@@ -21,6 +21,5 @@ Module Pages
 
 [Assessment](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/Home/9.-Assessment) — Complete the assessment and review the topics covered.
 
-[Resources](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/Home/10.-Resources) — Find documentation and additional learning resources.
 
 
