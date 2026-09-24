@@ -4,7 +4,7 @@ This module was created by Kathryn Hanes, Alainna Carmon, and Jerald Sippola.
 
 ## This module is designed to introduce students to the fundamentals of APIs and demonstrate how they can be used to retrieve fand display real-world weather information on an application. 
 
-Throughout the module, students will learn how applications communicate with APIs by sending requests, recieving messages, responses, and working with the data that is returned. Using the **Azure Maps Weather API**, students will learn how to retrieve different types of weather information, such as hourly and daily forcasts, severe weather alerts, historical data, and tropical storm locations.
+Throughout the module, students will learn how applications communicate with APIs by sending requests, recieving messages, responses, and working with the data that is returned. Using the **Open Mateo Weather API**, students will learn how to retrieve different types of weather information, such as hourly and daily forcasts, severe weather alerts, historical data, and tropical storm locations.
 
 The module combines instructional material with a hands-on demonstration and guided lab. Students will begin with a provided .NET MAUI project foundation and gradually implement Azure Maps API funcitonality into the applicaiton. Step-by-step instructions, examples, and partial code will be provided to help students understand how each feature works and how different components connect together.
 
