@@ -8,7 +8,7 @@
 
 [API Fundamentals](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/3.-API-Fundamentals)
 
-[Open-Meteo API](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/4.-Open-Meteo-API)
+[Open-Meteo API](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/4.-Open%E2%80%90Mateo-API)
 
 [Getting Started](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/5.-Getting-Started)
 
