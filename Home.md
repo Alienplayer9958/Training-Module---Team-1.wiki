@@ -4,7 +4,7 @@ This training module was created by Kathryn Hanes, Alainna Carmon, and Jerald Si
 
 Use the links below to quickly navigate through the module.
 
-Module Pages
+## Module Pages
 
 [Introduciton](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/1.-Introduction) — Learn about the purpose of the training module, what you will learn, and what to expect throughout the project.
 
