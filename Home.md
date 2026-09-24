@@ -5,7 +5,10 @@ This training module was created by Kathryn Hanes, Alainna Carmon, and Jerald Si
 Use the links below to quickly navigate through the module.
 
 Module Pages
-[Project Overview](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/1.-Introduction) — Project description, learning outcomes, and technologies used.
+
+[Introduciton](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/1.-Introduction — Learn about the purpose of the training module, what you will learn, and what to expect throughout the project.
+
+[Project Overview](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/2.-Project-Overview — Project description, learning outcomes, and technologies used.
 
 [API Fundamentals](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/Home/3.-API-Fundamentals) — Learn the basics of APIs, requests, responses, and JSON.
 
