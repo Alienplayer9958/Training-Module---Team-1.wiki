@@ -6,7 +6,7 @@ Use the links below to quickly navigate through the module.
 
 ## Module Pages
 
-[Introduciton](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/1.-Introduction) — Learn about the purpose of the training module, what you will learn, and what to expect throughout the project.
+[Introduction](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/1.-Introduction) — Learn about the purpose of the training module, what you will learn, and what to expect throughout the project.
 
 [Project Overview](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/2.-Project-Overview) — Project description, learning outcomes, and technologies used.
 
