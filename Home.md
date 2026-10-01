@@ -22,7 +22,7 @@ Use the links below to quickly navigate through the module.
 
 [Demonstration](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/Home/8.-Demonstration) — Access the project demonstration and walkthrough.
 
-[Assessment](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/Home/9.-Assessment) — Complete the assessment and review the topics covered.
+[Assessment](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/9.-Assessment) — Complete the assessment and review the topics covered.
 
 
 
