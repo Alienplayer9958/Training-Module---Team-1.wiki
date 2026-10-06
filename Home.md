@@ -18,9 +18,5 @@ Use the links below to quickly navigate through the module.
 
 [Tutorial / Lab](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/6.-Tutorial-Lab) — Follow the step-by-step instructions to build the weather application.
 
-[Code Examples](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/7.-Code-Examples) — View important code examples used throughout the module.
-
-[Demonstration](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/8.-Demonstration) — Access the project demonstration and walkthrough.
-
-[Assessment](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/9.-Assessment) — Complete the assessment and review the topics covered.
+[Assessment](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/7.-Assessment) — Complete the assessment and review the topics covered.
 
