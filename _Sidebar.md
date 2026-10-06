@@ -14,8 +14,4 @@
 
 [Tutorial / Lab](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/6.-Tutorial-Lab)
 
-[Code Examples](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/7.-Code-Examples)
-
-[Demonstration](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/8.-Demonstration)
-
-[Assessment](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/9.-Assessment)
+[Assessment](https://github.com/Alienplayer9958/Training-Module---Team-1/wiki/7.-Assessment)
